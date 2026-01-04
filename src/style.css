@@ -1,0 +1,84 @@
+@property --border-color {
+  syntax: "<color>";
+  initial-value: #000;
+  inherits: false;
+}
+
+body {
+  margin: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  background-color: #2d545e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.canvas-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  margin: 20px;
+  padding: 0;
+  align-items: stretch;
+  justify-content: flex-start;
+  border-radius: 4px;
+}
+
+.canvas-card .title {
+  position: relative;
+  padding: 8px;
+  font-size: 14px;
+  color: #eee;
+  background: #12343b;
+  text-align: center;
+  flex-shrink: 0;
+  border: 3px solid var(--border-color);
+  border-bottom: none;
+  border-radius: 4px 4px 0 0;
+}
+
+.canvas-card canvas {
+  display: block;
+  border-left: 3px solid var(--border-color);
+  border-right: 3px solid var(--border-color);
+}
+
+.canvas-container {
+  position: relative;
+}
+
+.canvas-card .description {
+  position: relative;
+  padding: 8px;
+  font-size: 12px;
+  color: #aaa;
+  background: #12343b;
+  text-align: center;
+  flex-shrink: 0;
+  border: 3px solid var(--border-color);
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+  min-height: 50px;
+}
+
+.fs-btn {
+  position: absolute;
+  bottom: 4px;
+  right: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #eee;
+  background: rgba(0, 0, 0, 0.55);
+  border: 1px solid #444;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.fs-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
