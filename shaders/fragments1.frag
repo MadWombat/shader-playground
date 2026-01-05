@@ -15,7 +15,7 @@ vec3 pallete(in float t) {
   vec3 a = vec3(0.734, 0.489, 0.720);
   vec3 b = vec3(0.218, 0.976, 0.836);
   vec3 c = vec3(1.164, 1.087, 0.693);
-  vec3 d = vec3(4.523, 1.306, 4.449);
+  vec3 d = vec3(2.570, 4.634, 3.723);
 
   return a + b * cos(2.0 * PI * (c * t + d));
 }
@@ -35,7 +35,7 @@ void main() {
     d = sin(d * 8.0 + uTime) / 8.0;
     d = abs(d);
 
-    d = 0.01 / d;
+    d = pow(0.01 / d, 1.4);
 
     final += col * d;
   }

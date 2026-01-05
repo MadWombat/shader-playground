@@ -5,7 +5,7 @@
   <meta charset="UTF-8" />
   <link rel="icon" type="image/jpeg" href="/wombat.jpg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="/src/style.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <title>Shader Experiments</title>
 </head>
 
@@ -26,14 +26,23 @@
       Adding different color calculations together
     </div>
   </div>
-  <!-- latest -->
-  <div id="latest">
-    <div class="title">Latest</div>
+  <!-- fragments #1 -->
+  <div id="fragments1">
+    <div class="title">Fragments #1</div>
     <canvas></canvas>
     <div class="description">
-      We will see
+      Copy of a wonderful tutorial by <a href="https://www.youtube.com/@kishimisu">kishimisu</a>
     </div>
-  </div>  
+  </div>
+  <!-- shapes #1 -->
+  <div id="shapes1">
+    <div class="title">Shapes #1</div>
+    <canvas></canvas>
+    <div class="description">
+      First attempts at ray marching with signed distance functions
+    </div>
+  </div>
+
   <script type="module" src="/src/main.ts"></script>
 </body>
 

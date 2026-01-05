@@ -1,8 +1,10 @@
+import './style.css';
+
 import vs from '@shaders/shared.vert?raw';
 import fs1 from '@shaders/circles1.frag?raw';
 import fs2 from '@shaders/circles2.frag?raw';
-
-import latest from '@shaders/latest.frag?raw';
+import fs3 from '@shaders/fragments1.frag?raw';
+import fs4 from '@shaders/shapes1.frag?raw';
 
 class WebGLCanvas {
     private canvas: HTMLCanvasElement;
@@ -43,7 +45,7 @@ class WebGLCanvas {
 
         const fsBtn = document.createElement('button');
         fsBtn.type = 'button';
-        fsBtn.className = 'fs-btn';
+        fsBtn.className = 'fs-btn outline';
         fsBtn.textContent = 'Full';
         fsBtn.addEventListener('click', () => this.toggleFullscreen());
         canvasContainer.appendChild(fsBtn);
@@ -228,5 +230,7 @@ class WebGLCanvas {
     app1.start();
     var app2 = new WebGLCanvas('circles2', 200, vs, fs2);
     app2.start();    
-    var app3 = new WebGLCanvas('latest', 800, vs, latest);
+    var app3 = new WebGLCanvas('fragments1', 200, vs, fs3);
+    app3.start();
+        var app3 = new WebGLCanvas('shapes1', 800, vs, fs4);
     app3.start();
